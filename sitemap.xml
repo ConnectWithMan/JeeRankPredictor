@@ -44,6 +44,14 @@
         <priority>0.95</priority>
     </url>
 
+    <!-- JEE Main Marks vs Percentile -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-marks-vs-percentile</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.95</priority>
+    </url>
+
     <!-- JEE Main College Predictor (NITs, IIITs, GFTIs) -->
     <url>
         <loc>https://jeerankpredictor.com/jee-main-college-predictor</loc>
