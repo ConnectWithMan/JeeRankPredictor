@@ -52,6 +52,14 @@
         <priority>0.95</priority>
     </url>
 
+    <!-- Combined JEE Main & Advanced College Predictor -->
+    <url>
+        <loc>https://jeerankpredictor.com/college-predictor</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.95</priority>
+    </url>
+
     <!-- JEE Main College Predictor (NITs, IIITs, GFTIs) -->
     <url>
         <loc>https://jeerankpredictor.com/jee-main-college-predictor</loc>
@@ -82,6 +90,14 @@
         <lastmod>2026-10-22</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.90</priority>
+    </url>
+
+    <!-- JEE Advanced Marks vs Percentile -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-advanced-marks-vs-percentile</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.92</priority>
     </url>
 
     <!-- JEE Advanced College Predictor (IIT Seats) -->
