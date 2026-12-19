@@ -28,6 +28,22 @@
         <priority>0.96</priority>
     </url>
 
+    <!-- JEE Main Exam Dates 2027 -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-exam-date</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
+    </url>
+
+    <!-- JEE Main City Intimation Slip 2027 -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-city-intimation-slip</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
+    </url>
+
     <!-- JEE Main Rank Predictor -->
     <url>
         <loc>https://jeerankpredictor.com/jee-main-rank-predictor</loc>
