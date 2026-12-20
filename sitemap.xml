@@ -44,6 +44,22 @@
         <priority>0.94</priority>
     </url>
 
+    <!-- JEE Main Mock Tests -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-mock-tests</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.93</priority>
+    </url>
+
+    <!-- JEE Main PYQs -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-pyqs</loc>
+        <lastmod>2026-12-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.93</priority>
+    </url>
+
     <!-- JEE Main Rank Predictor -->
     <url>
         <loc>https://jeerankpredictor.com/jee-main-rank-predictor</loc>
