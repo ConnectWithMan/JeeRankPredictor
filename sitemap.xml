@@ -44,6 +44,22 @@
         <priority>0.94</priority>
     </url>
 
+    <!-- JEE Main Admit Card 2027 -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-admit-card</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
+    </url>
+
+    <!-- JEE Main Candidate Login 2027 -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-login</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.93</priority>
+    </url>
+
     <!-- JEE Main Mock Tests -->
     <url>
         <loc>https://jeerankpredictor.com/jee-main-mock-tests</loc>
@@ -60,10 +76,10 @@
         <priority>0.93</priority>
     </url>
 
-    <!-- JEE Main Formula Sheet -->
+    <!-- JEE Formula Sheet -->
     <url>
-        <loc>https://jeerankpredictor.com/jee-main-formula-sheet</loc>
-        <lastmod>2026-12-25</lastmod>
+        <loc>https://jeerankpredictor.com/jee-formula-sheet</loc>
+        <lastmod>2026-12-26</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.93</priority>
     </url>
