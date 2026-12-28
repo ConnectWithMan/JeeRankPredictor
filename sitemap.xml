@@ -44,22 +44,6 @@
         <priority>0.94</priority>
     </url>
 
-    <!-- JEE Main Admit Card 2027 -->
-    <url>
-        <loc>https://jeerankpredictor.com/jee-main-admit-card</loc>
-        <lastmod>2026-12-26</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.94</priority>
-    </url>
-
-    <!-- JEE Main Candidate Login 2027 -->
-    <url>
-        <loc>https://jeerankpredictor.com/jee-main-login</loc>
-        <lastmod>2026-12-26</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.93</priority>
-    </url>
-
     <!-- JEE Main Mock Tests -->
     <url>
         <loc>https://jeerankpredictor.com/jee-main-mock-tests</loc>
@@ -72,14 +56,6 @@
     <url>
         <loc>https://jeerankpredictor.com/jee-main-pyqs</loc>
         <lastmod>2026-12-20</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.93</priority>
-    </url>
-
-    <!-- JEE Formula Sheet -->
-    <url>
-        <loc>https://jeerankpredictor.com/jee-formula-sheet</loc>
-        <lastmod>2026-12-26</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.93</priority>
     </url>
@@ -97,6 +73,14 @@
         <loc>https://jeerankpredictor.com/jee-main-percentile-predictor</loc>
         <lastmod>2026-10-22</lastmod>
         <changefreq>daily</changefreq>
+        <priority>0.95</priority>
+    </url>
+
+    <!-- JEE Main Percentile to Rank Calculator -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-main-percentile-to-rank</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
         <priority>0.95</priority>
     </url>
 
@@ -146,6 +130,14 @@
         <lastmod>2026-10-22</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.90</priority>
+    </url>
+
+    <!-- JEE Advanced Marks to Rank Calculator -->
+    <url>
+        <loc>https://jeerankpredictor.com/jee-advanced-marks-to-rank</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.94</priority>
     </url>
 
     <!-- JEE Advanced Marks vs Percentile -->
